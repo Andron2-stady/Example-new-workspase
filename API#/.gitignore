@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Секреты
+.env
+
+# Отчёты Allure
+allure-results/
+allure-report/
+
+# IDE
+.idea/
+.vscode/
+
+# Драйверы браузеров
+chromedriver*
+geckodriver*
+msedgedriver*
+*.exe
