@@ -1,0 +1,5 @@
+pytest>=8.0
+requests>=2.31
+selenium>=4.6
+allure-pytest>=2.13
+python-dotenv>=1.0
